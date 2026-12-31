@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+
+# Ignore original and intermediate datasets
+data/raw/
+data/processed/
+
+# Ignore large model artifacts
+models/tfidf_matrix.npz
+models/tfidf_vectorizer.pkl
